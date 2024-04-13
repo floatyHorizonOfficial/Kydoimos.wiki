@@ -14,6 +14,12 @@ Finally we have `C8 0D 00 00`, which is the print opcode with the arguments of l
 
 And then to end it "00".
 
+## Loading Libraries
+For this we'll use the exampleLib.py Library for this section. <br>
+The code for this program looks like this (Excl. Header): `90 0A 65 78 61 6D 70 6C 65 4C 69 62 91 0F 01 05 00` <br>
+First of we do `90 0A 65 78 61 6D 70 6C 65 4C 69 62`. We use opcode 90 and tell it the library name is 10 characters long, then we type "exampleLib". <br>
+After loading it we do `91 0F 01 05`, which uses the "Use Library" opcode 91. We tell it to use library with ID 0F, we give it 1 argument(the opcode) and that we wanna use opcode 05. In this case it just prints "Lib worked!"
+
 ## Basic Calculator
 The calculator app looks like this (Excl. Header): `05 02 00 00 2B 2D 05 0C 01 00 49 6E 70 75 74 20 4E 75 6D 62 65 72 05 0E 01 0F 4D 61 74 68 20 4F 70 65 72 61 74 69 6F 6E C8 0C 01 00 CB 02 00 C8 0E 01 0F CA 01 02 01 C8 0C 01 00 CB 02 02 21 02 01 70 00 00 63 00 00 00 57 70 00 01 63 00 00 00 64 00 21 02 00 49 02 02 51 00 03 C9 00 03 00 21 02 00 59 02 02 51 00 03 C9 00 03 00`. Pretty advanced looking right?
 
