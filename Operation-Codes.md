@@ -105,6 +105,8 @@ E0: Prints all registers and flags
 
 # Other
 FF: Header. Takes 4 Bytes: Reader(3), Version(1).
+90: Load Library. Takes at minimum 2 Bytes. File name length(1) (Excl. ".py"), file name(1-255) (Excl. ".py")
+91: Use opcode from Library. Takes at least 3 Bytes. Lib ID(1), Arguments count(1), Opcode+Arguments (1-255)
 
 
 
